@@ -19,7 +19,7 @@ setup(
     description="Convert Markdown to beautifully styled PDFs with themes, code highlighting, and table of contents",
     long_description=long_description,
     long_description_content_type="text/markdown",
-    url="https://github.com/openclaw/md2pdf",
+    url="https://github.com/KyleBuildsAI/md2pdf-public",
     packages=find_packages(),
     python_requires=">=3.9",
     install_requires=requirements,

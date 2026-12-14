@@ -1,5 +1,9 @@
 # md2pdf
 
+AI-assisted prototype &middot; [Download source](https://github.com/KyleBuildsAI/md2pdf-public/archive/refs/heads/main.zip)
+
+Run the setup commands from the extracted project folder in a Python virtual environment.
+
 Convert Markdown to beautifully styled PDFs with themes, code highlighting, and table of contents.
 
 ## Features
